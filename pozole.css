@@ -1,0 +1,51 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.menu {
+    list-style: none;
+    background: #222;
+    display: flex;
+}
+
+
+.menu li {
+    position: relative;
+}
+
+
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.menu a:hover {
+    background: #444;
+}
+
+.submenu {
+    list-style: none;
+    background: #333;
+    width: 180px;
+    display: none; 
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+
+.submenu li a {
+    padding: 12px;
+}
+
+
+.submenu.show {
+    display: block;
+}

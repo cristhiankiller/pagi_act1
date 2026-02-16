@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="pozole.css">
+</head>
+<body>
+
+<ul class="menu">
+
+    <li><a href="#">Inicio</a></li>
+
+    <li>
+        <a href="#" onclick="toggleMenu('pasa_tiempos')">pasa tiempos ▼</a>
+        <ul class="submenu" id="pasa_tiempos">
+            <li><a href="#">Jugar videojuegos</a></li>
+            <li><a href="#">Escuchar música</a></li>
+            <li><a href="#">Estar en redes sociales</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#" onclick="toggleMenu('acerca_de_mi')">acerca de mi ▼</a>
+        <ul class="submenu" id="acerca_de_mi">
+            <li><a href="#">Soy una persona tranquila</a></li>
+            <li><a href="#">Me cuesta concentrarme</a></li>
+            <li><a href="#">Soy carismático</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#" onclick="toggleMenu('metas')">metas ▼</a>
+        <ul class="submenu" id="metas">
+            <li><a href="#">Acabar mi carrera</a></li>
+            <li><a href="#">Conseguir experiencia</a></li>
+            <li><a href="#">Aprender cosas nuevas</a></li>
+        </ul>
+    </li>
+
+</ul>
+
+<script src="menu.js"></script>
+
+</body>
+</html>
